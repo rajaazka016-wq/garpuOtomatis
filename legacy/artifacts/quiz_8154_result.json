@@ -1,0 +1,101 @@
+{
+  "quiz_id": "8154",
+  "attempt_id": "186108",
+  "total_answered": 8,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "4",
+      "question": "Data jenis produk yang sering dibeli oleh online-shopper: Pakaian, Barang Elektronik, Makanan.  Data ini adalah data",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Amir menuliskan laporan banyak pengunjung web yang berubah menjadi pelanggan di suatu e-commerce. Data ditarik (retrieved) dari Google Analytics. Berdasarkan sumber dan jenis data dalam laporan Amir:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "6",
+      "question": "Tim pemasaran marketplace  Zarola melakukan angket mengenai metode pembayaran yang disukai pelanggan.  Survei dilakukan dengan mengirimkan Google Form secara acak kepada pelanggannya. Berdasarkan sumber dan jenis data dalam kasus ini:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "7",
+      "question": "Contoh Skala Nominal:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "8",
+      "question": "Contoh Skala Ordinal:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "9",
+      "question": "Contoh Skala Interval:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "10",
+      "question": "Contoh Skala Rasio:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "11",
+      "question": "Perhatikan Pictogram ini",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Sabtu, 7 November 2026, 21:07",
+    "Selesai | Sabtu, 7 November 2026, 21:13",
+    "Durasi | 6 min 23 detik",
+    "Poin | 1,00/11,00",
+    "Nilai | 9,09 dari 100,00",
+    " | Jawab 1 Soal 11Pilih...105 orang pemilik anjing mengunjungi VET327 orang pemilik kucing mengunjungi VET327 orang pemilik anjing mengunjungi VET105 orang pemilik kucing mengunjungi VET",
+    " | Jawab 2 Soal 11Pilih...105 orang pemilik anjing mengunjungi VET327 orang pemilik kucing mengunjungi VET327 orang pemilik anjing mengunjungi VET105 orang pemilik kucing mengunjungi VET"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=186108&cmid=8154"
+}

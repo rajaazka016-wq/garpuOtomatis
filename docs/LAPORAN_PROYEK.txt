@@ -1,0 +1,89 @@
+================================================================================
+                    LAPORAN STATUS PROYEK V-CLASS AUTOMATION
+                      Update Terakhir: 13 Oktober 2026
+================================================================================
+
+1. RINGKASAN CAPAIAN & STATUS SISTEM
+--------------------------------------------------------------------------------
+Project Directory : C:\Users\Hp\Documents\hermesDir\vclass-automation
+Identitas User    : [STUDENT_NAME] (NPM: [STUDENT_NPM], Kelas: [STUDENT_CLASS])
+Akun Mahasiswa    : [VCLASS_USERNAME]
+Semester Berjalan : PTA 2026/2027
+
+A. Autentikasi Headless Moodle (100% SELESAI & STABIL)
+   - Sistem login sudah migrasi ke Microsoft 365 Entra ID SSO.
+   - Script moodle.py otomatis menangani flow OAuth2, input username, password,
+     bypass prompt KMSI ("Stay signed in"), dan mengamankan cookie MoodleSession.
+   - Sesi terverifikasi aktif pada profil publik V-Class resmi Gunadarma.
+
+B. Engine Laporan Praktikum Colab (100% SELESAI, APPROVED & IDENTIK MUSA)
+   - Modul mandiri: colab_exporter.py
+   - Mengambil template asli dosen 38 sel, mengeksekusi kode di kernel lokal (.venv),
+     dan mengekspor ke format HTML dengan styling Colab resmi.
+   - Perbaikan krusial:
+     * Heading dan tabel diformat rata kiri (left-aligned) sesuai standar Colab.
+     * Aturan CSS Anti-Clipping (@media print { break-inside: avoid !important })
+       menghilangkan total bug teks terpotong/terbelah horizontal di batas halaman.
+     * Cetak menggunakan format Letter (scale 0.80) menghasilkan tepat 10 halaman.
+     * Header & Footer otomatis menyuntikkan tanggal riil dan URL Google Drive asli:
+       https://colab.research.google.com/drive/1nFtYYvzrodNH8XDFleFUa7Ag-q7bwEOx#scrollTo=PJSL-2H-bL7L
+     * Output hipotesis ("Tolak H0") dan sel kesimpulan utuh di halaman 10.
+   - File output terverifikasi:
+     C:\Users\Hp\Downloads\51425061_RAJA_AZKA_OKTABRIANO_1IA14_Pertemuan2.pdf (579 KB)
+
+C. Watchdog Notifikasi Cron (SELESAI, SAAT INI: PAUSED)
+   - Job ID: c5123dadd090 (Jadwal: 0 9,21 * * * / Jam 09:00 & 21:00 WIB).
+   - Menggunakan state tracking (state/seen_items.json) agar tidak ada spam.
+   - Format Telegram rapi tanpa emoji, label per baris terpisah.
+   - Output cron senyap (stdout 0 byte) agar tidak memicu pesan sampah.
+
+D. Bot Telegram UI (@vclassAnswerAutomaticlyBot)
+   - Interface dibersihkan dari tombol tidak perlu (Scan & Auto Submit dicopot).
+   - Menu utama:
+     [ Kerjain Tugas ]
+     [ Cek Log Terakhir ]  [ Setting AI ]
+     [ Status Sistem ]
+   - Submenu "Kerjain Tugas" siap bercabang ke [ Full Blind Automatic ] & [ Hybrid ].
+   - Mendukung pengaturan Primary AI (9Router) dan Fallback AI mandiri.
+
+
+2. DAFTAR MATA KULIAH & AKTIVITAS TERDETEKSI (PTA 2026/2027)
+--------------------------------------------------------------------------------
+A. Teori: Komputasi Big Data (Course ID: 8)
+   - Kuis M01 (ID: 58)  : SELESAI (Arsip: outputs/hasil_kuis_m01.txt)
+   - Kuis M02 (ID: 348) : SELESAI (Arsip: outputs/hasil_kuis_id_348.txt)
+
+B. Praktikum: Praktikum Komputasi Big Data (Course ID: 24)
+   - Pengumpulan Tugas M2 (ID: 210) : TERKIRIM & SIAP DINILAI
+   - Pre-Test M2 (ID: 202)          : SELESAI
+   - Post-Test M2 (ID: 209)         : SELESAI
+   - Pre-Test M3 (ID: 417)          : Dibuka 12 Oktober 2026, 07:30 WIB
+   - Post-Test M3 (ID: 425)         : Dibuka 12 Oktober 2026, 07:30 WIB
+
+
+3. TO-DO LIST & AGENDA PENGEMBANGAN BESOK
+--------------------------------------------------------------------------------
+PR 1: Kasus Tugas MTK / Fisika (Engine Tulis Tangan Folio V2)
+   - Baseline Alignment: Deteksi garis horizontal kertas folio otomatis via OpenCV/PIL
+     agar tulisan menempel presisi di atas garis (tidak melayang).
+   - Math Notation Renderer: Menangani penulisan pecahan bertingkat, kurung matriks,
+     dan simbol turunan/integral agar tidak berantakan jika menggunakan font tulisan tangan.
+   - Multi-Page Auto-Split: Pemotongan otomatis jika jawaban melebihi 1 halaman folio
+     dan penggabungan ke PDF bergaya scan dokumen.
+   - Foto master folio asli milik user untuk tekstur dan pencahayaan alami.
+
+PR 2: Quiz Engine & Dynamic Timeout Budgeting
+   - Membaca sisa waktu dari server Moodle secara dinamis.
+   - Alokasi waktu per soal agar pengerjaan tuntas 1 menit sebelum batas kuis habis.
+   - Jalur eksekusi kilat (fast-inference) untuk kuis pendek 10 menit (Pre/Post-Test).
+   - RAG slide materi perkuliahan per section untuk akurasi jawaban pilihan ganda.
+   - Failover otomatis ke Fallback API jika koneksi primary mengalami kendala.
+
+PR 3: Integrasi Tombol Telegram "Kerjain Tugas"
+   - Menghubungkan pilihan [ Full Blind Automatic ] dan [ Hybrid ] ke modul runner.
+   - Verifikasi status pengerjaan akhir sebelum konfirmasi dikirim ke Telegram.
+
+================================================================================
+File laporan fisik tersimpan di:
+C:\Users\Hp\Documents\hermesDir\vclass-automation\LAPORAN_PROYEK.txt
+================================================================================

@@ -1,0 +1,141 @@
+{
+  "quiz_id": "712",
+  "attempt_id": "82535",
+  "total_answered": 10,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Dalam analisis prioritas pemeliharaan jalan, alur pencarian jalur tercepat dari simpul asal ke simpul tujuan di seluruh kota menggunakan algoritma...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Algoritma Dijkstra merupakan algoritma graf standar yang digunakan untuk menentukan rute atau jalur tercepat/terpendek dari simpul asal ke simpul tujuan.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Apa makna dari kutipan \"Garbage In, Garbage Out\" dalam konteks data preprocessing?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02a slide Tantangan big data, 'garbage in, garbage out' berarti data masukan yang salah atau buruk akan menghasilkan keputusan dan keluaran analisis yang salah pula.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Pada studi kasus FMCG PT DNJ, masalah adanya beberapa nama outlet seperti \"Toko Berkah\", \"TK BERKAH\", dan \"Toko Berkah Jaya\" yang merujuk pada toko yang sama diselesaikan dengan cara...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Variasi penulisan entitas atau nama outlet yang merujuk pada objek fisik yang sama diselesaikan melalui teknik fuzzy matching (pencocokan berbasis kemiripan string) dan deduplikasi data master.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Mengapa penyelarasan nama kelurahan antara data BPS dan OpenStreetMap (OSM) perlu dilakukan pada tahap awal pengolahan?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Penyelarasan nama kelurahan antar-sumber data seperti BPS dan OSM diperlukan karena perbedaan ejaan dan penulisan dapat menyebabkan kegagalan penggabungan data (inconsistent IDs) yang memicu masalah kualitas data.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Apa tindakan yang tepat ketika ditemukan nilai penjualan yang hilang (missing values) dalam jumlah sedikit dan terdistribusi secara acak pada data transaksi toko harian?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Pada tahapan praproses dan penjaminan kualitas data, data hilang yang berjumlah sedikit dan acak tepat ditangani melalui imputasi menggunakan nilai historis (rata-rata/median) agar tidak mendistorsi analitik serta menghindari prinsip garbage in, garbage out.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "6",
+      "question": "Pada kasus pengolahan data jalan Kelurahan Kedung Waringin, metode yang digunakan untuk memetakan simpul jalan dan fasilitas ke dalam poligon wilayah kelurahan adalah...",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Metode yang digunakan untuk memetakan data titik seperti simpul jalan dan fasilitas ke dalam poligon batas wilayah administratif adalah operasi spatial join (join spasial).",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "7",
+      "question": "Menurut studi (State of Data Science 2020) yang dikutip narasumber, berapa persen waktu seorang data scientist yang dihabiskan hanya untuk menyiapkan dan membersihkan data?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Menurut laporan Anaconda State of Data Science 2020, data scientist menghabiskan sekitar 45% waktunya untuk persiapan dan pembersihan data (terdiri dari 26% data cleansing dan 19% data loading/preparation).",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "2/2",
+        "confidence": "majority (2/3)"
+      }
+    },
+    {
+      "number": "8",
+      "question": "Mengapa pengubahan satuan ukuran (Unit of Measure / UOM) seperti pcs, karton, dan dus menjadi satu satuan standar sangat krusial sebelum analisis dilakukan?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Menstandarkan satuan ukuran (UOM) sangat krusial karena menjumlahkan atau menganalisis angka dengan satuan berbeda akan menghasilkan data yang tidak bermakna (garbage in, garbage out).",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "9",
+      "question": "Empat pilar utama dalam data preprocessing adalah...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Empat pilar utama dalam tahap data preprocessing secara akademis terdiri atas Data Cleaning, Data Integration, Data Transformation, dan Data Reduction.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "10",
+      "question": "Pada kasus penanganan pencilan (outliers), bagaimana cara membedakan antara kesalahan ketik (typo extra zero) dengan lonjakan penjualan yang sah (karena promosi)?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Untuk memverifikasi keabsahan data pencilan seperti lonjakan penjualan vs kesalahan ketik, diperlukan pemeriksaan bukti transaksi (PO) dan penerapan batasan aturan bisnis (business sane-range rules) yang melibatkan pemahaman domain (kualitas data).",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    }
+  ],
+  "review_info": [
+    "Hari / Tanggal : | : | Senin / 19 Oktober 2025",
+    "Pukul | : | 11.30 -14.30",
+    "Durasi | : | 60 menit",
+    "Jenis Soal | : | 20 soal Pilihan Ganda",
+    "Kesempatan menjawab | : | 3 x kesempatan",
+    "Status | Selesai mengerjakan",
+    "Dimulai | Senin, 19 Oktober 2026, 12:41",
+    "Selesai | Senin, 19 Oktober 2026, 12:47",
+    "Durasi | 6 min 17 detik"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/view.php?id=712"
+}

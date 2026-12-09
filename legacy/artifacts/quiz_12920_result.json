@@ -1,0 +1,50 @@
+{
+  "quiz_id": "12920",
+  "attempt_id": "160275",
+  "total_answered": 2,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Data pada Tabel 1 ini adalah data sampel. Tabel 1. Perhitungan Statistik Sampel",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Data dalam Tabel 2 adalah data sampel.",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Selasa, 3 November 2026, 18:14",
+    "Selesai | Selasa, 3 November 2026, 18:18",
+    "Durasi | 4 min 43 detik",
+    "Poin | 0,00/2,00",
+    "Nilai | 0,00 dari 10,00 (0%)",
+    "Rata-rata sampel = \\(\\bar{x}\\) = | Jawab 1 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Ragam sampel = s2 = | Jawab 2 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Simpangan baku sampel = s = | Jawab 3 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Modus | Jawab 4 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Median | Jawab 5 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Koefisien Varians = KV = | Jawab 6 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Jika diketahui rata-rata populasi = µ = 24 dan  simpangan baku populasi = σ =4 dan nilai data = x = 28, maka nilai Angka baku = z= | Jawab 7 Soal 1Pilih...2216.07%-11202112.55.433.54",
+    "Rata-rata sampel = \\(\\bar{x}\\) = | Jawab 1 Soal 2Pilih...46.757.86%47.566.900.246.57%87.75",
+    "Ragam sampel = s2 = | Jawab 2 Soal 2Pilih...46.757.86%47.566.900.246.57%87.75",
+    "Simpangan baku sampel = s = | Jawab 3 Soal 2Pilih...46.757.86%47.566.900.246.57%87.75",
+    "Koefisien Varians = KV = | Jawab 4 Soal 2Pilih...46.757.86%47.566.900.246.57%87.75",
+    "Jika nilai x = 99, rata-rata populasi = µ = 88, dan simpangan baku populasi = σ = 45, maka nilai z = | Jawab 5 Soal 2Pilih...46.757.86%47.566.900.246.57%87.75"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=160275&cmid=12920"
+}

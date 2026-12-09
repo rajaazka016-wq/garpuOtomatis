@@ -1,0 +1,221 @@
+{
+  "quiz_id": "8028",
+  "attempt_id": "110822",
+  "total_answered": 20,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Berapa perkiraan data yang dibuat dan direplikasi di seluruh dunia pada tahun 2026 menurut materi narasumber?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Manakah pertanyaan berikut yang termasuk data mining, bukan sekadar query database?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Menurut data Seagate yang dikutip narasumber, berapa persen data yang berhasil dimanfaatkan menjadi insight yang dapat ditindaklanjuti?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Urutan yang benar pada Data-to-Insight Value Chain adalah...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Sebuah toko ingin mengelompokkan pelanggannya berdasarkan perilaku belanja agar dapat menyusun promosi yang berbeda untuk tiap kelompok. Tugas data mining yang sesuai adalah...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "6",
+      "question": "Algoritma Apriori dan FP-Growth digunakan untuk tugas data mining yang menjawab pertanyaan \"Apa yang sering muncul bersamaan?\", yaitu...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "7",
+      "question": "Apa yang dimaksud dengan data mining?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "8",
+      "question": "Pernyataan \"Keterlambatan pembayaran terkonsentrasi pada segmen dengan keterlambatan berulang\" menjawab pertanyaan \"Mengapa hal itu terjadi?\" dan termasuk level business analytics...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "9",
+      "question": "Komputasi terdistribusi (distributed computing) seperti Spark dibenarkan penggunaannya ketika...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "10",
+      "question": "Memprediksi apakah seorang pelanggan akan berhenti berlangganan (churn) atau tidak, berdasarkan data historis pelanggan yang sudah diberi label, merupakan contoh tugas data mining...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "11",
+      "question": "Apa makna pernyataan \"Having data ≠ Having insight\" dalam materi narasumber?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "12",
+      "question": "Pada studi kasus penentuan lokasi pembangunan 2 juta homepass ICONNET, apa yang dilakukan pada tahap data analytics?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "13",
+      "question": "Pada arsitektur Big Data Computing yang dipaparkan narasumber, Apache Spark berada pada tahap...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "14",
+      "question": "Manakah contoh penerapan deteksi anomali?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "15",
+      "question": "Model data mining dapat meniru ketidakadilan yang tersimpan dalam data historis. Isu etika ini disebut...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "16",
+      "question": "Memprediksi beban listrik harian untuk menyiapkan pasokan merupakan contoh tugas data mining...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "17",
+      "question": "Pada model D-I-K-W, rangkaian \"12 → Week 12 of 2026 → Potentially Increasing Demand → Stock Additional Quantity\", langkah \"Stock Additional Quantity\" mewakili tingkat...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "18",
+      "question": "Dalam alur \"Digitalization Is Also Data Generation\", apa yang dimaksud dengan digital footprint?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "19",
+      "question": "Urutan tahap pada proses penemuan pengetahuan (KDD) yang benar adalah...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    },
+    {
+      "number": "20",
+      "question": "Pada studi kasus analisis churn pelanggan fixed broadband dengan K-Means, klaster manakah yang memiliki profil durasi gangguan tinggi dan churn tinggi?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback (semua pass gagal)",
+      "metadata": {
+        "mode": "fallback_error"
+      }
+    }
+  ],
+  "review_info": [
+    "Hari / Tanggal : | : | Senin / 26 Oktober 2025",
+    "Pukul | : | 11.30 -14.30",
+    "Durasi | : | 60 menit",
+    "Jenis Soal | : | 20 soal Pilihan Ganda",
+    "Kesempatan menjawab | : | 3 x kesempatan",
+    "Status | Selesai mengerjakan",
+    "Dimulai | Senin, 26 Oktober 2026, 11:46",
+    "Selesai | Senin, 26 Oktober 2026, 11:59",
+    "Durasi | 13 min 42 detik"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/view.php?id=8028"
+}

@@ -1,0 +1,71 @@
+{
+  "quiz_id": "8161",
+  "attempt_id": "160040",
+  "total_answered": 3,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "",
+      "selected_option": "A",
+      "selected_value": "Tidak dapat ditentukan karena teks soal dan pilihan jawaban kosong",
+      "reasoning": "Teks pertanyaan dan pilihan jawaban tidak disertakan dalam prompt sehingga jawaban definitif tidak dapat diidentifikasi dari materi slide.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "1/3",
+        "confidence": "split (1/3)"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Data Sampel",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Data Sampel",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Selasa, 3 November 2026, 16:37",
+    "Selesai | Selasa, 3 November 2026, 17:18",
+    "Durasi | 40 min 35 detik",
+    "Poin | 0,00/3,00",
+    "Nilai | 0,00 dari 100,00",
+    "Nilai Max data tersebut = | Jawab 1 Soal 1Pilih...7228291221172013",
+    "Nilai Min data tersebut = | Jawab 2 Soal 1Pilih...7228291221172013",
+    "Range data tersebut = | Jawab 3 Soal 1Pilih...7228291221172013",
+    "Rata-rata populasi ini (μ) = | Jawab 4 Soal 1Pilih...7228291221172013",
+    "Modus data tersebut = | Jawab 5 Soal 1Pilih...7228291221172013",
+    "Letak Median | Jawab 6 Soal 1Pilih...7228291221172013",
+    "Median | Jawab 7 Soal 1Pilih...7228291221172013",
+    "Rata-rata sampel \\(\\bar{x}\\) = | Jawab 1 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "Kelas Modus | Jawab 2 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "TBB Kelas Modus = | Jawab 3 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "Interval kelas = i - | Jawab 4 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "d1= | Jawab 5 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "d2= | Jawab 6 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "Modus - | Jawab 7 Soal 2Pilih...632691.587.752786 - 1121885.595",
+    "Letak Median = | Jawab 1 Soal 3Pilih...84.669...58.52715059 - 856385.5652",
+    "Kelas Median | Jawab 2 Soal 3Pilih...84.669...58.52715059 - 856385.5652",
+    "TBB Kelas Median | Jawab 3 Soal 3Pilih...84.669...58.52715059 - 856385.5652",
+    "Interval kelas = i - | Jawab 4 Soal 3Pilih...84.669...58.52715059 - 856385.5652",
+    "s = | Jawab 5 Soal 3Pilih...84.669...58.52715059 - 856385.5652",
+    "fM = | Jawab 6 Soal 3Pilih...84.669...58.52715059 - 856385.5652",
+    "Median | Jawab 7 Soal 3Pilih...84.669...58.52715059 - 856385.5652"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=160040&cmid=8161"
+}

@@ -1,0 +1,57 @@
+{
+  "quiz_id": "8156",
+  "attempt_id": "160802",
+  "total_answered": 3,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Teknik Penarikan Sampel",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Review Notasi Penjumlahan",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Fungsi Ceiling dan Fungsi Ceiling",
+      "selected_option": "",
+      "selected_value": "",
+      "reasoning": "Nihil opsi",
+      "metadata": {
+        "mode": "error"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Selasa, 3 November 2026, 21:07",
+    "Selesai | Selasa, 3 November 2026, 21:08",
+    "Durasi | 1 min 41 detik",
+    "Poin | 0,00/3,00",
+    "Nilai | 0,00 dari 100,00",
+    "Penarikan sampel Acak Sederhana, Sistematik,  Berlapis, Gerombol dan Area termasuk teknik ... | Jawab 1 Soal 1Pilih...Penarikan Sampel ProbabilitasPenarikan sampel dalam jumlah terbatasPenarikan Sampel Non ProbabilitasPenarikan sampel dalam jumlah tidak terbatas",
+    "Penarikan sampel Quota, Purposive, Snowball, Self-Selection dan Convenience termasuk teknik penarikan | Jawab 2 Soal 1Pilih...Penarikan Sampel ProbabilitasPenarikan sampel dalam jumlah terbatasPenarikan Sampel Non ProbabilitasPenarikan sampel dalam jumlah tidak terbatas",
+    " | Jawab 1 Soal 2Pilih...7255(36)^216357225851365",
+    " | Jawab 2 Soal 2Pilih...7255(36)^216357225851365",
+    " | Jawab 3 Soal 2Pilih...7255(36)^216357225851365",
+    " | Jawab 1 Soal 3Pilih...304022171978462304146119772218",
+    " | Jawab 2 Soal 3Pilih...304022171978462304146119772218",
+    " | Jawab 3 Soal 3Pilih...304022171978462304146119772218",
+    " | Jawab 4 Soal 3Pilih...304022171978462304146119772218"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=160802&cmid=8156"
+}

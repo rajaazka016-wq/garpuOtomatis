@@ -1,0 +1,72 @@
+{
+  "quiz_id": "16405",
+  "attempt_id": "226522",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Dalam sebuah dataset terdapat data usia, jenis kelamin, dan pendapatan. Jenis kelamin termasuk jenis data apa?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Berdasarkan materi perkuliahan, jenis kelamin (gender) bertipe objek yang berisi teks/kategori (male/female) sehingga tergolong sebagai data kategorikal.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Dalam m achine l earning, apa yang dimaksud dengan fitur (feature)?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fitur (feature) dalam machine learning merujuk pada variabel atau atribut input (kolom informasi) dari data yang digunakan oleh model untuk melakukan prediksi terhadap kelas target.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Mengapa fitur dalam dataset yang memiliki rentang nilai berbeda perlu dilakukan scaling?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi video, scaling (seperti StandardScaler) bertujuan menyamakan skala atau rentang pengukuran antar fitur agar memiliki skala nilai yang sebanding dan tidak mendistorsi proses pembelajaran model.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Mengapa data kategorikal perlu diubah menjadi data numerik sebelum digunakan dalam beberapa algoritma machine l earning ?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Sesuai materi video, sebagian besar algoritma machine learning tidak dapat langsung memproses data berbentuk teks atau kategori sehingga membutuhkan representasi numerik melalui teknik encoding.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Mengapa data perlu dipersiapkan sebelum digunakan untuk membuat model m achine l earning ?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Persiapan data (data preparation) dilakukan agar data bersih, sesuai format, dan lebih siap diproses oleh algoritma machine learning guna menghasilkan model dengan performa yang baik.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Jumat, 13 November 2026, 14:52",
+    "Selesai | Jumat, 13 November 2026, 14:53",
+    "Durasi | 22 detik",
+    "Nilai | 10,00 dari 10,00 (100%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=226522&cmid=16405"
+}

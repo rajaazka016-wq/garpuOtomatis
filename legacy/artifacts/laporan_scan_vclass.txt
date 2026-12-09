@@ -1,0 +1,49 @@
+=================================================================
+        LAPORAN STATUS V-CLASS UNIVERSITAS GUNADARMA
+Waktu Scan : 2026-10-10 22:34:13
+Mahasiswa  : [STUDENT_NAME] [STUDENT_NPM]
+Akun       : [VCLASS_USERNAME]
+Kelas/NPM  : [STUDENT_CLASS] / [STUDENT_NPM]
+=================================================================
+
+
+[KURSUS ID: 8] PTA 2026/2027 | 2-FTI | Komputasi Big Data | TEAM TEACHING
+-----------------------------------------------------------------
+  * [Kuis] Kuis M01: An Overview of Big Data Computing (ID: 58)
+    Section : Pertemuan M01: An Overview of Big Data Computing
+    Jadwal  : Senin / 28 September 2025 | Pukul: 11.30 -14.30
+    Aturan  : 60 menit | 20 soal Pilihan Ganda | 3 x kesempatan
+    Status  : Selesai mengerjakan (Can Attempt: True)
+
+  * [Kuis] Kuis M02: Big Data Computing, Applications, and Technologies (ID: 348)
+    Section : Pertemuan M02: Big Data Computing, Applications, and Technologies
+    Jadwal  : Senin - Minggu / 5 - 11 Oktober 2025 | Pukul: 11.30 -23.59
+    Aturan  : 60 menit | 20 soal Pilihan Ganda | 3 x kesempatan
+    Status  : Selesai mengerjakan (Can Attempt: True)
+
+
+[KURSUS ID: 24] PTA 2026/2027 | 2-FTI | Praktikum Komputasi Big Data
+-----------------------------------------------------------------
+  * [Tugas] Pengumpulan Tugas (M2)  Penugasan (ID: 210)
+    Section : Pertemuan 2 - Moda Self-Study: Review Dasar Statistika
+    Deadline: No due date
+    Status  : Terkirim dan siap dinilai
+
+  * [Kuis] Pre-Test (M2)  Kuis (ID: 202)
+    Section : Pertemuan 2 - Moda Self-Study: Review Dasar Statistika
+    Jadwal  : - | Pukul: -
+    Aturan  : - | - | -
+    Status  : Selesai mengerjakan (Can Attempt: True)
+
+  * [Kuis] Post-Test (M2)  Kuis (ID: 209)
+    Section : Pertemuan 2 - Moda Self-Study: Review Dasar Statistika
+    Jadwal  : - | Pukul: -
+    Aturan  : - | - | -
+    Status  : Selesai mengerjakan (Can Attempt: True)
+
+=================================================================
+RINGKASAN AKHIR:
+- Total Kursus Terpantau : 2
+- Total Kuis (Quiz)      : 4
+- Total Penugasan (Assign: 1
+=================================================================

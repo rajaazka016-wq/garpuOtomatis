@@ -1,0 +1,163 @@
+{
+  "quiz_id": "576",
+  "attempt_id": "49690",
+  "total_answered": 20,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Mengapa Hadoop menggunakan pendekatan mengirim program ke data?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Pendekatan memindahkan komputasi ke data (data locality) digunakan karena memindahkan data berukuran raksasa melalui jaringan akan membebani bandwidth, sehingga komputasi lokal dilakukan untuk meminimalkan transfer data jaringan sebagaimana dijelaskan pada konsep MapReduce di slide M02b."
+    },
+    {
+      "number": "2",
+      "question": "Dalam arsitektur AI Client → Gateway → MCP Server → Data Warehouse, apa fungsi utama Gateway?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Fungsi utama Gateway dalam arsitektur AI dan sistem data adalah sebagai lapisan tata kelola keamanan yang memverifikasi identitas, menerapkan kebijakan akses, serta mencatat jejak audit (audit trail)."
+    },
+    {
+      "number": "3",
+      "question": "Apa tujuan utama Model Context Protocol (MCP)?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Model Context Protocol (MCP) merupakan protokol standar terbuka yang dirancang untuk menghubungkan aplikasi AI dengan berbagai sumber data dan sistem eksternal secara terstandarisasi."
+    },
+    {
+      "number": "4",
+      "question": "Apa pendekatan yang direkomendasikan untuk memulai implementasi AI pada Data Warehouse perusahaan?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Sesuai prinsip tata kelola data dan Responsible AI, implementasi AI harus dimulai secara bertahap melalui proyek pilot pada satu domain dengan batasan akses read-only guna menjamin keamanan serta akurasi."
+    },
+    {
+      "number": "5",
+      "question": "Apa yang terjadi ketika sebuah DataNode mengalami kerusakan?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Sistem kluster HDFS dirancang dengan toleransi kesalahan (survives node failures by design) di mana data direplikasi ke beberapa DataNode, sehingga jika satu node rusak, data tetap dapat dibaca dari salinan blok di mesin lain."
+    },
+    {
+      "number": "6",
+      "question": "Dalam HDFS, apa peran NameNode?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Dalam arsitektur HDFS, NameNode bertindak sebagai master node yang mengelola metadata dan mencatat lokasi setiap blok data yang tersebar di DataNode."
+    },
+    {
+      "number": "7",
+      "question": "Manakah contoh penggunaan stream processing?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Stream processing menangani data kejadian seketika tanpa batas dengan latensi hitungan milidetik hingga detik ketika keterlambatan jawaban berakibat fatal, seperti memicu alarm sensor secara real-time."
+    },
+    {
+      "number": "8",
+      "question": "Apa yang dimaksud dengan scale out dalam konteks big data?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Scale out didefinisikan sebagai pendekatan horizontal dengan menambah jumlah mesin biasa (add more ordinary machines) secara terdistribusi untuk meningkatkan kapasitas sistem, sebagaimana dijelaskan pada slide 'Scale up vs scale out' (M02b.pptx) dan transkrip video."
+    },
+    {
+      "number": "9",
+      "question": "Manakah yang termasuk enam syarat utama agar Data Warehouse siap digunakan oleh AI (AI-ready)?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Kriteria kesiapan data dan data warehouse mencakup data yang mudah diakses, dimengerti, konsisten, tepercaya, terkendali (tata kelola/governance), dan efisien."
+    },
+    {
+      "number": "10",
+      "question": "Dalam proses tool-calling loop MCP, siapa yang menjalankan aksi pada sistem nyata, seperti menjalankan query ke database?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Dalam arsitektur tool-calling loop MCP, LLM hanya menghasilkan rencana/perintah pemanggilan alat, sedangkan MCP Server yang secara langsung mengeksekusi aksi nyata seperti query ke database."
+    },
+    {
+      "number": "11",
+      "question": "Dalam arsitektur MCP, apa perbedaan antara Host, Client, dan Server?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Dalam arsitektur Model Context Protocol (MCP), Host adalah aplikasi AI penginisiasi, Client adalah komponen konektor/protokol di dalam Host, dan Server bertugas mengekspos kemampuan, konteks, serta tools dari sistem lokal/eksternal."
+    },
+    {
+      "number": "12",
+      "question": "Manakah praktik keamanan yang sesuai untuk MCP?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Praktik keamanan yang tepat untuk interaksi tool/agen seperti MCP adalah menerapkan least privilege, validasi input, izin pengguna (human-in-the-loop), serta audit trail sesuai prinsip keamanan dan Responsible AI pada materi slide."
+    },
+    {
+      "number": "13",
+      "question": "Apa fungsi utama HDFS dalam ekosistem Hadoop?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "HDFS (Hadoop Distributed File System) berfungsi sebagai sistem penyimpanan terdistribusi yang menyimpan data berukuran besar dengan memecahnya ke dalam blok-blok di berbagai mesin dalam sebuah cluster."
+    },
+    {
+      "number": "14",
+      "question": "Mengapa setiap jawaban AI yang menggunakan data perusahaan sebaiknya menyertakan SQL yang dijalankan?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Menyertakan kueri SQL memungkinkan adanya jejak audit (audit trail) dan transparansi sehingga alur pengambilan data oleh AI dapat diverifikasi serta ditelusuri kebenarannya sesuai prinsip tata kelola dan Responsible AI."
+    },
+    {
+      "number": "15",
+      "question": "Apa fungsi utama YARN dalam Hadoop?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "YARN (Yet Another Resource Negotiator) merupakan komponen arsitektur Hadoop yang berfungsi mengelola dan mengalokasikan sumber daya komputasi di seluruh klaster kepada aplikasi atau pekerjaan yang sedang berjalan."
+    },
+    {
+      "number": "16",
+      "question": "Apa fungsi utama Model Context Protocol (MCP) dalam menghubungkan AI dengan sistem perusahaan?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Model Context Protocol (MCP) berfungsi sebagai protokol terbuka atau jalur standar yang menghubungkan LLM/agen AI dengan sistem dan sumber data perusahaan."
+    },
+    {
+      "number": "17",
+      "question": "Manakah urutan tahapan yang benar dalam MapReduce?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Sesuai materi slide M02b 'MapReduce, explained with Pemilu', tahapan pemrosesan MapReduce berurutan dari MAP (proses lokal paralel), SHUFFLE (pengelompokan hasil per key), lalu REDUCE (agregasi nilai)."
+    },
+    {
+      "number": "18",
+      "question": "Apa perbedaan utama batch processing dan stream processing?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Berdasarkan materi slide M02b (Batch vs streaming), batch memproses data yang dikumpulkan secara terjadwal/berkala (bounded, on a schedule), sedangkan streaming memproses data seketika saat peristiwa tiba (unbounded, as they arrive)."
+    },
+    {
+      "number": "19",
+      "question": "Dalam proses word count, apa yang dilakukan tahap Reduce?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Pada konsep MapReduce, tahap Reduce berfungsi melakukan agregasi atau penjumlahan nilai untuk setiap kunci (kata) setelah dikelompokkan pada tahap shuffle."
+    },
+    {
+      "number": "20",
+      "question": "Apa perbedaan utama antara Tools, Resources, dan Prompts dalam MCP?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Dalam arsitektur MCP (Model Context Protocol), Tools berfungsi untuk mengeksekusi aksi/pemanggilan alat, Resources menyediakan data konteks, dan Prompts merupakan template instruksi yang telah ditentukan sebelumnya."
+    }
+  ],
+  "review_info": [
+    "Hari / Tanggal : | : | Senin / 12 Oktober 2025",
+    "Pukul | : | 11.30 -14.30",
+    "Durasi | : | 60 menit",
+    "Jenis Soal | : | 20 soal Pilihan Ganda",
+    "Kesempatan menjawab | : | 3 x kesempatan",
+    "Status | Selesai mengerjakan",
+    "Dimulai | Senin, 12 Oktober 2026, 11:42",
+    "Selesai | Senin, 12 Oktober 2026, 11:47",
+    "Durasi | 5 min 9 detik",
+    "Status | Selesai mengerjakan",
+    "Dimulai | Senin, 12 Oktober 2026, 11:38",
+    "Selesai | Senin, 12 Oktober 2026, 11:41",
+    "Durasi | 3 min 22 detik"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/view.php?id=576"
+}

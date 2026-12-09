@@ -1,0 +1,72 @@
+{
+  "quiz_id": "12176",
+  "attempt_id": "157658",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Tipe data ordinal adalah data yang bersifat kualitatif yang merepresentasikan sebuah skala atau order.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Data ordinal tipe kualitatif representasikan urutan atau skala bertingkat sesuai bagan jenis data modul.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Berikut adalah data yang termasuk dalam data kategori ordinal, kecuali:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Golongan darah masuk kategori nominal tanpa urutan tingkat, bukan ordinal merujuk bagan tipe data Pertemuan VI.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Apa fungsi metode dropna() pada library Pandas?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Metode dropna() pada Pandas hapus baris atau kolom berisi missing value (NaN) pada tahap data cleaning.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Apa yang dimaksud dengan d ata cleaning dalam proses pengolahan data?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Data cleaning proses perbaiki atau hapus data tidak akurat, tidak konsisten, atau hilang sebelum data masuk algoritma pemodelan sesuai materi Pertemuan VI.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Outliers dan missing value dapat Anda hilangkan dengan menggunakan perintah?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Materi Pertemuan VI eksplisit sebut hapus data NaN dan outliers pakai operasi drop.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Senin, 2 November 2026, 21:01",
+    "Selesai | Senin, 2 November 2026, 21:02",
+    "Durasi | 50 detik",
+    "Nilai | 10,00 dari 10,00 (100%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=157658&cmid=12176"
+}

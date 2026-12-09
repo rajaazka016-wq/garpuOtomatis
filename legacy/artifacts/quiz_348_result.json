@@ -1,0 +1,159 @@
+{
+  "quiz_id": "348",
+  "attempt_id": "44423",
+  "total_answered": 20,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Menurut Bank Indonesia, jumlah transaksi QRIS di Indonesia sepanjang tahun 2025 mencapai sekitar...",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Berdasarkan materi M02b.pptx slide WARM-UP (sumber Bank Indonesia via Kontan), jumlah transaksi QRIS di Indonesia pada tahun 2025 mencapai 15,51 miliar transaksi (15.51 billion)."
+    },
+    {
+      "number": "2",
+      "question": "Pada tim big data, peran yang bertugas membangun alur data (mengumpulkan, menyimpan, dan mengolah data) adalah...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Berdasarkan materi M02a.pptx bagian 'Siapa mengerjakan apa?', Data engineer adalah peran yang bertugas membangun alur data (pipeline)."
+    },
+    {
+      "number": "3",
+      "question": "Apa yang dimaksud dengan perawatan prediktif (predictive maintenance) pada mesin produksi?",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Berdasarkan materi M02a.pptx pada studi kasus perawatan prediktif di pabrik, perawatan prediktif memanfaatkan data sensor (getaran, suhu, arus) dan model prediksi sehingga mesin diperbaiki sebelum rusak."
+    },
+    {
+      "number": "4",
+      "question": "Apa keunggulan utama Apache Spark dibandingkan Hadoop MapReduce generasi awal?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan materi M02b.pptx (slide 'The Workhorse' dan 'History in Four Eras'), keunggulan Spark adalah menyimpan hasil antara di memori (in-memory) alih-alih menulis ke disk di setiap tahapan seperti pada Hadoop MapReduce."
+    },
+    {
+      "number": "5",
+      "question": "Teknik yang membuat LLM mencari dokumen yang relevan terlebih dahulu sebelum menyusun jawaban, sehingga jawaban berdasar pada sumber, disebut...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02b.pptx pada bagian RAG (Retrieval-Augmented Generation), teknik ini digunakan untuk mengambil data/dokumen relevan terlebih dahulu agar jawaban LLM berlandaskan sumber data yang faktual dan dapat disitasi."
+    },
+    {
+      "number": "6",
+      "question": "Dalam tingkatan nilai data, urutan dari yang paling mentah sampai yang paling bernilai adalah...",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan slide M02a.pptx bagian 'Dari data ke keputusan', hierarki dari yang paling mentah hingga paling bernilai adalah Data, Informasi, Pengetahuan, hingga Kebijaksanaan."
+    },
+    {
+      "number": "7",
+      "question": "Manakah yang merupakan keuntungan menyewa kapasitas komputasi di cloud dibandingkan membangun server sendiri?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan materi M02a.pptx pada bagian 'Cloud: kapasitas yang bisa disewa', keuntungan menyewa di cloud adalah bayar sesuai pemakaian dan kapasitas bisa ditambah dalam hitungan menit."
+    },
+    {
+      "number": "8",
+      "question": "Ungkapan \"garbage in, garbage out\" dalam big data bermakna...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02a.pptx pada bagian tantangan kualitas data, ungkapan 'garbage in, garbage out' didefinisikan sebagai data yang salah menghasilkan keputusan yang salah."
+    },
+    {
+      "number": "9",
+      "question": "Pemberian skor risiko penipuan (fraud) ketika pembayaran sedang berlangsung paling tepat menggunakan mode pemrosesan...",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Berdasarkan tabel perbandingan Batch vs Streaming pada slide M02b.pptx, penilaian risiko fraud saat pembayaran berlangsung (fraud scoring while a payment is in flight) memerlukan latensi rendah dalam hitungan milidetik sehingga menggunakan pemrosesan Streaming."
+    },
+    {
+      "number": "10",
+      "question": "Pendekatan meningkatkan kemampuan sistem dengan cara menambah banyak komputer biasa yang bekerja bersama disebut...",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan materi M02b bagian Two Ways to Grow, scale out (horizontal) adalah pendekatan meningkatkan kapasitas sistem dengan cara menambah lebih banyak komputer biasa (add more ordinary machines)."
+    },
+    {
+      "number": "11",
+      "question": "Urutan tahapan dalam MapReduce yang benar adalah...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02b.pptx pada bagian MapReduce, tahapan komputasi terdistribusi secara berurutan adalah MAP (memproses partisi data lokal), SHUFFLE (mengelompokkan hasil perantara berdasarkan key), dan REDUCE (mengagregasi seluruh nilai untuk tiap key)."
+    },
+    {
+      "number": "12",
+      "question": "Feature store open-source bernama Feast, yang kini digunakan secara luas, dikembangkan oleh perusahaan Indonesia yaitu...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02b.pptx slide Classic Machine Learning, Feast yang merupakan open-source feature store dibangun oleh Gojek bersama Google pada tahun 2018."
+    },
+    {
+      "number": "13",
+      "question": "Hubungan antara data, komputasi, dan AI yang disampaikan narasumber adalah...",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Pada materi M02b.pptx Session 2 disebutkan secara eksplisit: 'Data is the fuel. Compute is the engine. AI is what we build with both'."
+    },
+    {
+      "number": "14",
+      "question": "Pada studi kasus pemantauan jembatan, sebagian data diolah di dekat sensor agar alarm dapat langsung menyala tanpa menunggu kiriman ke server pusat. Konsep ini disebut...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02a.pptx pada slide studi kasus pemantauan jembatan, pengolahan sebagian data di dekat sumber/sensor agar respons lebih cepat tanpa menunggu server pusat disebut edge computing."
+    },
+    {
+      "number": "15",
+      "question": "Urutan tahapan pipeline big data yang benar adalah...",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan materi M02a.pptx pada bagian pipeline big data dan ringkasan alur data, urutan tahapan yang benar adalah Kumpulkan → Simpan → Olah → Analisis → Tampilkan."
+    },
+    {
+      "number": "16",
+      "question": "Mengapa data berukuran sangat besar (big data) tidak dapat diolah hanya dengan satu komputer?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02b slide 'Why one machine is not enough', satu komputer tidak mencukupi karena keterbatasan kapasitas storage (penyimpanan), memory (RAM), serta waktu (time) pemrosesan yang terlalu lama."
+    },
+    {
+      "number": "17",
+      "question": "Di Indonesia, pelindungan data pribadi diatur dalam...",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Berdasarkan materi M02a dan M02b, pelindungan data pribadi di Indonesia secara spesifik diatur dalam UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)."
+    },
+    {
+      "number": "18",
+      "question": "Risiko AI berupa jawaban yang terdengar meyakinkan tetapi sebenarnya dibuat-buat disebut...",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan materi M02b.pptx bagian Responsible AI, risiko hallucination didefinisikan sebagai 'confident, made-up answers' (jawaban yang percaya diri/meyakinkan namun dibuat-buat)."
+    },
+    {
+      "number": "19",
+      "question": "Sekumpulan komputer yang terhubung jaringan dan bekerja sebagai satu sistem dalam komputasi terdistribusi disebut...",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan materi M02a.pptx pada bagian Komputasi terdistribusi, Cluster didefinisikan sebagai sekumpulan komputer biasa yang terhubung jaringan dan bekerja sebagai satu sistem."
+    },
+    {
+      "number": "20",
+      "question": "Karakteristik big data yang menggambarkan bahwa kebenaran dan keandalan data perlu diuji disebut...",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Berdasarkan materi M02a.pptx pada bagian kilas balik 5V, Veracity didefinisikan sebagai karakteristik di mana kebenaran data perlu diuji (how trustworthy)."
+    }
+  ],
+  "review_info": [
+    "Hari / Tanggal : | : | Senin - Minggu / 5 - 11 Oktober 2025",
+    "Pukul | : | 11.30 -23.59",
+    "Durasi | : | 60 menit",
+    "Jenis Soal | : | 20 soal Pilihan Ganda",
+    "Kesempatan menjawab | : | 3 x kesempatan",
+    "Status | Selesai mengerjakan",
+    "Dimulai | Sabtu, 10 Oktober 2026, 21:29",
+    "Selesai | Sabtu, 10 Oktober 2026, 21:31",
+    "Durasi | 2 min 15 detik"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/view.php?id=348"
+}

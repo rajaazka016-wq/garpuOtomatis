@@ -1,0 +1,98 @@
+{
+  "quiz_id": "8158",
+  "attempt_id": "186149",
+  "total_answered": 8,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "2",
+      "question": "Menurut Anda, jika dalam suatu gugus data diketahui nilai minimum = 38, dan akan digunakan cara praktis yaitu dengan menggunakan Bilangan Kelipatan 5 sebagai Batas Kelas, maka Batas Bawah Kelas ke 1 =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Gunakan Aturan Sturges : \\( k = 1 + (3.322 \\times log\\ n) \\) Jika terdapat 250 data, dan log 250 = 2.40, maka banyak kelas yang dapat dibentuk adalah:",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Dengan menggunakan Aturan Sturges, diketahui Tabel Distribusi Frekuensi (TDF) untuk suatu gugus data akan memiliki banyak kelas = k = 11. Jika nilai maksimum dalam Gugus data tersebut = 1259. Dan nilai minimum dalam Gugus data tersebut = 608. Maka range data =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Dengan menggunakan Aturan Sturges, diketahui Tabel Distribusi Frekuensi (TDF) untuk suatu gugus data akan memiliki banyak kelas = k = 11. Jika nilai maksimum dalam Gugus data tersebut = 1259. Dan nilai minimum dalam Gugus data tersebut = 608. Maka interval kelas untuk TDF tersebut =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "6",
+      "question": "Jika dalam suatu TDF terdapat kelas dengan TBB = 9.5 dan TBA = 22.5, maka Titik Tengah Kelas (TTK) tersebut =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "7",
+      "question": "Pada suatu TDF, kelas ke 1 memiliki Batas Bawah (BB) = 49 sedangkan Batas Atas (BA) = 68. BB kelas ke 2 = 69 dan BA kelas ke 2 = 88. Interval kelas TDF tersebut =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "8",
+      "question": "Pada suatu TDF, kelas ke 1 memiliki Batas Bawah (BB) = 49 sedangkan Batas Atas (BA) = 68. BB kelas ke 2 = 69 dan BA kelas ke 2 = 88. Tepi Batas Atas (TBA) kelas ke 1 =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    },
+    {
+      "number": "10",
+      "question": "Perbedaan Histogram dengan Diagram Balok (Bar Chart):",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Sabtu, 7 November 2026, 21:13",
+    "Selesai | Sabtu, 7 November 2026, 21:20",
+    "Durasi | 6 min 24 detik",
+    "Poin | 1,00/10,00",
+    "Nilai | 10,00 dari 100,00"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=186149&cmid=8158"
+}

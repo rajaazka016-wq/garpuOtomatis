@@ -1,0 +1,72 @@
+{
+  "quiz_id": "8015",
+  "attempt_id": "138538",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Tipe data ordinal adalah data yang bersifat kualitatif yang merepresentasikan sebuah skala atau order.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Pernyataan tersebut benar karena data ordinal merupakan bagian dari data kategorikal (kualitatif) yang memiliki urutan atau tingkatan skala nilai yang jelas, seperti level kepuasan atau keparahan sakit sebagaimana dijelaskan pada materi pembersihan data.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Tidak semua dataset dapat langsung digunakan atau dianalisa.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Pernyataan bernilai benar karena seperti dijelaskan pada materi pembersihan data, adakalanya dataset memiliki missing value, anomali, atau tipe data yang tidak sesuai sehingga harus melalui proses pembersihan dan transformasi data terlebih dahulu sebelum dapat dianalisa atau dimodelkan.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Tahapan data cleansing adalah tahapan yang dilakukan untuk memilih fitur yang akan digunakan untuk selanjutnya digunakan dalam pembangunan model.",
+      "selected_option": "B",
+      "selected_value": "0",
+      "reasoning": "Pernyataan tersebut salah karena pemilihan fitur merupakan tahapan feature selection, sedangkan tahapan data cleansing bertujuan membersihkan data dari nilai null, anomali, maupun outlier sebelum proses pemodelan.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Tahapan data preparation merupakan salah satu tahapan penting dalam pembangunan sebuah model berbasis AI.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Pada materi video 5.1 dijelaskan bahwa tahapan data preparation merupakan salah satu tahapan krusial dalam siklus pembangunan model machine learning/AI agar data bersih dan siap diproses.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Anda dapat menerapkan model AI yang sudah dibangun kedalam aplikasi berbentuk mobile maupun website.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan video materi 5.1, model yang telah dilatih dengan baik dapat dideploy atau diimplementasikan ke dalam sistem maupun aplikasi berbasis web maupun mobile.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Jumat, 30 Oktober 2026, 16:46",
+    "Selesai | Jumat, 30 Oktober 2026, 16:47",
+    "Durasi | 58 detik",
+    "Nilai | 10,00 dari 10,00 (100%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=138538&cmid=8015"
+}

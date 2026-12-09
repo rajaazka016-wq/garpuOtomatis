@@ -1,0 +1,98 @@
+{
+  "quiz_id": "11316",
+  "attempt_id": "186206",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Tabel 1 menyajikan cuplikan 94616 data  sampel nilai belanja pelanggan toko online  yang sudah tersortir secara ascending, tetapi belum dikelompokkan ke dalam Distribusi Frekuensi . Tabel 1. Nilai Belanja Online Shoppers",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    },
+    {
+      "number": "2",
+      "question": "Tabel 1 menyajikan cuplikan 94616 data  sampel nilai belanja pelanggan toko online  yang sudah tersortir secara ascending, tetapi belum dikelompokkan ke dalam Distribusi Frekuensi . Tabel 1. Nilai Belanja Online Shoppers",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    },
+    {
+      "number": "3",
+      "question": "Gunakan Tabel 2 untuk menyelesaikan soal berikut. Data dalam TDF adalah data sampel. Tabel 2. Grouped Data",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    },
+    {
+      "number": "4",
+      "question": "Gunakan Tabel 2 untuk menyelesaikan soal berikut. Data dalam TDF adalah data sampel. Tabel 2. Grouped Data",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    },
+    {
+      "number": "5",
+      "question": "Berdasarkan transkrip akademik di bawah ini, hitunglah Nilai Indeks Prestasi (IP) =",
+      "selected_option": "A",
+      "selected_value": "0",
+      "reasoning": "Fallback awal",
+      "metadata": {
+        "mode": "fast_fallback"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Sabtu, 7 November 2026, 21:20",
+    "Selesai | Sabtu, 7 November 2026, 21:24",
+    "Durasi | 4 min 20 detik",
+    "Poin | 0,00/5,00",
+    "Nilai | 0,00 dari 100,00",
+    "Range data tersebut | Jawab 1 Soal 1Pilih...4544520497981780250",
+    "Jika diketahui log (94616) = 4.98 dan banyaknya kelas k = 1 +(3.322 ×log n) maka k = ... (Ceiling) | Jawab 2 Soal 1Pilih...4544520497981780250",
+    "Jika interval kelas  = = | Jawab 3 Soal 1Pilih...4544520497981780250",
+    "Bila akan dibuat TDF, maka Batas Bawah Kelas pertama-nya = | Jawab 4 Soal 1Pilih...4544520497981780250",
+    "Batas Bawah Kelas kedua = | Jawab 5 Soal 1Pilih...4544520497981780250",
+    "Letak Median = | Jawab 1 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "Median = | Jawab 2 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "Letak Kuartil ke 1 (Q1) = | Jawab 3 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "Q1 = | Jawab 4 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "Letak Desil ke 7 (D7) = | Jawab 5 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "D7 = | Jawab 6 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "Letak Persentil ke 81 (P81) = | Jawab 7 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "P81 = | Jawab 8 Soal 2Pilih...400.547308.576639.77802596.166231.9663.62197.7523654.25",
+    "Letak Median | Jawab 1 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "Kelas Median | Jawab 2 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "TBB Kelas Median | Jawab 3 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "Interval kelals = i = | Jawab 4 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "Selisih Letak Median dengan Frekuensi Kumulatif Sebelum Kelas Median = s = | Jawab 5 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "fM = | Jawab 6 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "Median = | Jawab 7 Soal 3Pilih...21506315259 - 85276558.584.66...87",
+    "Letak Kuartil ke 1 (Q1) = | Jawab 1 Soal 4Pilih...167 - 193113 - 13986 - 11228524059 - 857532 - 58",
+    "Kelas Kuartil ke 1 (Q1) = | Jawab 2 Soal 4Pilih...167 - 193113 - 13986 - 11228524059 - 857532 - 58",
+    "Letak Desil ke 8 (D8) = | Jawab 3 Soal 4Pilih...167 - 193113 - 13986 - 11228524059 - 857532 - 58",
+    "Kelas Desil ke 8 (D8) = | Jawab 4 Soal 4Pilih...167 - 193113 - 13986 - 11228524059 - 857532 - 58",
+    "Letak Persentil ke 95 (P95) = | Jawab 5 Soal 4Pilih...167 - 193113 - 13986 - 11228524059 - 857532 - 58",
+    "Kelas Persentil ke 95 (P95) = | Jawab 6 Soal 4Pilih...167 - 193113 - 13986 - 11228524059 - 857532 - 58"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=186206&cmid=11316"
+}

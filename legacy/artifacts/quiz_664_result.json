@@ -1,0 +1,77 @@
+{
+  "quiz_id": "664",
+  "attempt_id": "89721",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Jenis analisis ini menganalisis kumpulan data yang berupa frekuensi, nilai dengan frekuensi terbanyak, nilai minimum dan nilai maksimum dari suatu variabel penelitian.",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Univariate analysis berfokus pada analisis satu variabel tunggal untuk melihat karakteristik distribusi seperti frekuensi, nilai modus/terbanyak, serta nilai minimum dan maksimum.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Anda dapat mengetahui data yang bersifat outlier, dengan menggunakan diagram boxplot.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Diagram boxplot secara standar digunakan dalam analisis data dan statistik untuk memvisualisasikan sebaran data serta mendeteksi nilai pencilan (outlier) melalui batas interquartile range (IQR).",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Jenis diagram yang biasa digunakan untuk melakukan analisa distribusi adalah:",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Histogram merupakan jenis visualisasi standar yang secara khusus digunakan untuk menganalisis dan menampilkan bentuk distribusi frekuensi dari data numerik.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Di bawah ini yang merupakan distribusi yang biasa digunakan sebagai acuan distribusi normal adalah:",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Distribusi normal secara standar dalam statistika dan sains data dikenal serta diacu sebagai distribusi Gauss (Gaussian distribution).",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Teknik analisis yang dilakukan untuk menganalisis hubungan dari dua variabel adalah:",
+      "selected_option": "E",
+      "selected_value": "4",
+      "reasoning": "Bivariate Analysis merupakan teknik analisis statistik yang secara khusus digunakan untuk meneliti keterkaitan atau hubungan antara dua variabel.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Rabu, 21 Oktober 2026, 03:05",
+    "Selesai | Rabu, 21 Oktober 2026, 03:10",
+    "Durasi | 5 min 25 detik",
+    "Nilai | 10,00 dari 10,00 (100%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=89721&cmid=664"
+}

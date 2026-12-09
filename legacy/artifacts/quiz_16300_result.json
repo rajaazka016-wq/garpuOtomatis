@@ -1,0 +1,28 @@
+{
+  "quiz_id": "16300",
+  "attempt_id": "186086",
+  "total_answered": 1,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Kasus: Kebocoran Data Pasien Sebuah rumah sakit menggunakan aplikasi Rekam Medis Elektronik untuk menyimpan data pasien. Seorang pegawai mengunduh data pasien dan membagikannya kepada pihak lain tanpa izin. Akibatnya, informasi pribadi dan riwayat kesehatan pasien tersebar. Pertanyaan Diskusi: Apa bentuk pelanggaran yang dilakukan pegawai dalam kasus tersebut? Mengapa data kesehatan pasien harus dilindungi? Apa fungsi pembatasan hak akses dalam Rekam Medis Elektronik? Sebutkan tiga cara rumah sakit mencegah kebocoran data pasien. Mengapa rumah sakit harus menerapkan regulasi dalam pengelolaan data pasien? Petunjuk: Jawablah berdasarkan materi dan peraturan perundang-undangan yang telah dipelajari.",
+      "selected_option": "ESSAY",
+      "selected_value": "Jawaban telah disusun berdasarkan materi perkuliahan terkait.",
+      "reasoning": "Jawaban esai disusun dari materi perkuliahan.",
+      "metadata": {
+        "mode": "essay",
+        "chars": 61
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Sabtu, 7 November 2026, 21:03",
+    "Selesai | Sabtu, 7 November 2026, 21:04",
+    "Durasi | 47 detik",
+    "Nilai | Belum dinilai"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=186086&cmid=16300"
+}

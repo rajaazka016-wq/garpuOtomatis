@@ -1,0 +1,127 @@
+{
+  "quiz_id": "16409",
+  "attempt_id": "227373",
+  "total_answered": 10,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Dalam proses KNN, apa fungsi dari knn.fit(x_train, y_train.ravel()) ?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Fungsi .fit() pada algoritma machine learning seperti KNN digunakan untuk melatih model menggunakan data latih (x_train dan y_train).",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Pada visualisasi menggunakan sns.countplot() , informasi apa yang ingin diketahui dari kolom income?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Visualisasi countplot digunakan untuk melihat distribusi frekuensi atau jumlah data pada setiap kategori/kelas dari kolom target income.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Pada algoritma K-Nearest Neighbors (KNN), apa yang dimaksud dengan nilai k?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Pada algoritma K-Nearest Neighbors (KNN), nilai k merepresentasikan jumlah tetangga terdekat (nearest neighbors) yang dipertimbangkan untuk menentukan kelas atau prediksi suatu data.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Dalam praktikum KNN, mengapa nilai k dicoba dari 1 hingga 19?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Mencoba rentang nilai k (misalnya 1 hingga 19) pada algoritma KNN bertujuan untuk hyperparameter tuning guna menemukan nilai k optimal dengan performa atau akurasi model terbaik.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Dataset yang memiliki jumlah data pada setiap kelas yang tidak seimbang disebut imbalanced dataset.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Materi secara eksplisit menyatakan bahwa perbandingan data yang memiliki distribusi kelas yang tidak seimbang disebut imbalanced.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "6",
+      "question": "Apa tujuan penggunaan StandardScaler dalam persiapan data?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Materi video menjelaskan bahwa proses pengolahan fitur numerik menggunakan StandardScaler bertujuan untuk menyamakan skala atau rentang pengukuran antar fitur agar perbedaan skala angka tidak memengaruhi model.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "7",
+      "question": "Apa fungsi dari data.head(5) pada Pandas?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Berdasarkan materi video, fungsi data.head() digunakan untuk menampilkan data teratas (5 baris pertama) dari dataset.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "8",
+      "question": "StandardScaler digunakan untuk mengubah fitur kategorikal seperti jenis pekerjaan menjadi angka.",
+      "selected_option": "Salah",
+      "selected_value": "0",
+      "reasoning": "StandardScaler digunakan untuk menyamakan skala fitur numerik, sedangkan untuk mengubah fitur kategorikal menjadi representasi angka digunakan teknik encoding seperti OrdinalEncoder.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "9",
+      "question": "Apa kegunaan Scatter Matrix Plot dalam eksplorasi data?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Materi menjelaskan bahwa scatter matrix plot digunakan untuk membuat sekumpulan scatter plot guna menganalisis bentuk hubungan antar variabel.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "10",
+      "question": "Pada proses data preparation, apa tujuan mengganti nilai \"?\" menjadi NaN?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Berdasarkan materi video, nilai tanda tanya '?' diubah menjadi NaN agar Pandas dapat mengenali dan menandai nilai tersebut sebagai missing value (nilai yang hilang) sehingga dapat dideteksi dan ditangani dengan tepat.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Jumat, 13 November 2026, 16:56",
+    "Selesai | Jumat, 13 November 2026, 16:57",
+    "Durasi | 59 detik",
+    "Nilai | 10,00 dari 10,00 (100%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=227373&cmid=16409"
+}

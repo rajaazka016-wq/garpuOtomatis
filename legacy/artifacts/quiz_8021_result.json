@@ -1,0 +1,72 @@
+{
+  "quiz_id": "8021",
+  "attempt_id": "138556",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Jumlah penduduk memiliki tipe data kategorikal.",
+      "selected_option": "B",
+      "selected_value": "0",
+      "reasoning": "Jumlah penduduk merupakan data hitungan yang bertipe data numerik diskrit (numerical), bukan kategorikal.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Data gender merupakan contoh data kategorikal.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Materi Video 5.1 secara eksplisit menyebutkan bahwa gender bersama warna iris mata dan tipe darah merupakan contoh dari data kategorikal.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Perlu dilakukan transformasi kepada data yang berjenis kategorikal karena tidak semua algoritma dapat menerima input yang berjenis kategori.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Berdasarkan video materi 5.1, transformasi data kategorikal ke numerik perlu dilakukan karena tidak semua algoritma machine learning dapat menerima masukan bertipe kategori.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Perintah .delete adalah perintah yang dapat digunakan untuk menghapus data yang bersifat anomali.",
+      "selected_option": "B",
+      "selected_value": "0",
+      "reasoning": "Pernyataan tersebut salah karena berdasarkan materi video pembersihan data, perintah Pandas yang digunakan untuk mengeliminasi atau menghapus baris data anomali adalah .drop(), bukan .delete().",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Anda dapat mengetahui adanya anomali pada data dengan menggunakan perintah .describe",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Perintah .describe() menampilkan ringkasan statistik seperti nilai minimum dan maksimum yang memungkinkan kita mengidentifikasi nilai anomali, seperti nilai negatif pada tarif taksi (fare_amount).",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Jumat, 30 Oktober 2026, 16:49",
+    "Selesai | Jumat, 30 Oktober 2026, 16:50",
+    "Durasi | 1 min 7 detik",
+    "Nilai | 10,00 dari 10,00 (100%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=138556&cmid=8021"
+}

@@ -1,0 +1,61 @@
+{
+  "quiz_id": "20984",
+  "attempt_id": "227362",
+  "total_answered": 3,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Hasil Permutasi kata WANNABETUBE = WANNABETUBE    W = 1     A = 1     N =2     B = 2     E = 2      T = 1     U = 1",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "Permutasi kata WANNABETUBE dihitung menggunakan Dalil 4 Permutasi Bersekat yaitu n! / (n1! n2! ... nk!) = 11! / (1! 2! 2! 2! 2! 1! 1!) = 11! / 16, yang merupakan bentuk pecahan/formula pada opsi D.",
+      "metadata": {
+        "mode": "self_consistency_3pass",
+        "votes_count": "3/3",
+        "confidence": "unanimous (3/3)"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Terdapat 17 pelanggan WannaBeTube?  (WBT) yang terdiri 9 pelanggan Regular dan 8 pelanggan Solid Di akhir soal ini Anda akan menghitung  P(Pelanggan) yaitu peluang terpilihnya 12 dari 17 pelanggan WBT yang terdiri dari 7 pelanggan Regular dan 5 pelanggan Solid secara acak. Jawab pertanyaan-pertanyaan berikut dengan secara urut",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    },
+    {
+      "number": "3",
+      "question": "Peluang seorang Vlogger Baru di channel WBT mendapat lebih dari 500 subscribers dalam waktu 1 bulan = P(M) = 0.28 Peluang seorang Vlogger Baru di channel WBT menerima endorsement (iklan) satu produk dalam waktu 1 bulan = P(E) = 0.45 Peluang seorang Vlogger Baru di channel WBT menerima endorsement (iklan) satu produk dan ia mendapat lebih dari 500 subscribers dalam waktu 1 bulan  = P(E ∩ M) = 0.1512",
+      "selected_option": "MATCH",
+      "selected_value": "",
+      "reasoning": "Setiap dropdown dicocokkan dengan materi.",
+      "metadata": {
+        "mode": "match",
+        "count": 0
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Jumat, 13 November 2026, 16:54",
+    "Selesai | Jumat, 13 November 2026, 16:56",
+    "Durasi | 1 min 52 detik",
+    "Poin | 1,00/3,00",
+    "Nilai | 33,33 dari 100,00",
+    "Banyak cara memilih 12 dari 17 pelanggan WBT =  N = = | Jawab 1 Soal 2Pilih...20160.6743618836560.3257",
+    "Banyak cara memilih 7 dari 9 pelanggan Regular = n1 = = | Jawab 2 Soal 2Pilih...20160.6743618836560.3257",
+    "Banyak cara memilih 5 dari 8 pelanggan Solid = n2 == | Jawab 3 Soal 2Pilih...20160.6743618836560.3257",
+    "Hitung banyak cara memilih 12 pelanggan WBT yang terdiri dari 7 pelanggan Regular dan 5 pelanggan Solid = n = n1 × n2 = | Jawab 4 Soal 2Pilih...20160.6743618836560.3257",
+    "P(Pelanggan) yaitu peluang terpilihnya 12 dari 17 pelanggan WBT yang terdiri dari  7 pelanggan Regular dan 5 pelanggan Solid secara acak. P (Pelanggan)   =   = | Jawab 5 Soal 2Pilih...20160.6743618836560.3257",
+    "Peluang seorang Vlogger Baru di channel WBT menerima endorsement (iklan) satu produk setelah ia mendapat lebih dari 500 subscribers dalam waktu 1 bulan = P(E|M) = | Jawab 1 Soal 3Pilih...TIDAK0.540.460.3360.126YA0.874",
+    "Peluang seorang Vlogger Baru di channel WBT mendapat lebih dari 500 subscribers dalam waktu 1 bulan setelah ia menerima endorsement (iklan) satu produk = = = P(M|E) = | Jawab 2 Soal 3Pilih...TIDAK0.540.460.3360.126YA0.874",
+    "Apakah Kejadian M dan Kejadian E Kejadian-Kejadian saling bebas Bebas? | Jawab 3 Soal 3Pilih...TIDAK0.540.460.3360.126YA0.874",
+    "Seandainya, M dan E adalah kejadian-kejadian Bebas, maka P(E ∩ M) = | Jawab 4 Soal 3Pilih...TIDAK0.540.460.3360.126YA0.874"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=227362&cmid=20984"
+}

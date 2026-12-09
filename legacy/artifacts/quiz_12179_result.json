@@ -1,0 +1,72 @@
+{
+  "quiz_id": "12179",
+  "attempt_id": "157661",
+  "total_answered": 5,
+  "unanswered": 0,
+  "emergency_triggered": false,
+  "answers": [
+    {
+      "number": "1",
+      "question": "Apa yang dimaksud dengan One-Hot Encoding?",
+      "selected_option": "D",
+      "selected_value": "3",
+      "reasoning": "One-Hot Encoding ubah variabel kategori jadi kolom representasi biner 0 dan 1.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "2",
+      "question": "Jumlah penduduk memiliki tipe data kategorikal.",
+      "selected_option": "B",
+      "selected_value": "0",
+      "reasoning": "Jumlah penduduk data numerik kuantitatif diskrit hasil hitungan, bukan kategorikal kualitatif.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "3",
+      "question": "Jika suatu dataset memiliki nilai ekstrem yang sangat memengaruhi rata-rata atau nilai kosong, metode yang lebih tepat digunakan adalah?",
+      "selected_option": "B",
+      "selected_value": "1",
+      "reasoning": "Nilai ekstrem rusak mean, imputasi modus tahan outlier.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "4",
+      "question": "Kelemahan Label Encoding jika diterapkan pada data nominal yang tidak memiliki urutan adalah dapat menimbulkan kesan bahwa kategori memiliki hubungan tingkatan atau urutan.",
+      "selected_option": "A",
+      "selected_value": "1",
+      "reasoning": "Label Encoding tetapkan nilai integer urut, buat model anggap data nominal miliki relasi ordinal.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    },
+    {
+      "number": "5",
+      "question": "Kolom tanggal memiliki format campuran seperti \"01-10-2026\" dan \"2026/10/01\" dan kolom tanggal merupakan data yang memang dibutuhkan untuk pemrosesan berikutnya. Langkah yang tepat untuk Anda lakukan adalah?",
+      "selected_option": "C",
+      "selected_value": "2",
+      "reasoning": "Data tanggal dibutuhkan pemrosesan lanjut, maka langkah pembersihan data tepat menyeragamkan format tanggal jadi konsisten.",
+      "metadata": {
+        "mode": "fast_single_pass",
+        "confidence": "direct"
+      }
+    }
+  ],
+  "review_info": [
+    "Status | Selesai mengerjakan",
+    "Dimulai | Senin, 2 November 2026, 21:02",
+    "Selesai | Senin, 2 November 2026, 21:02",
+    "Durasi | 52 detik",
+    "Nilai | 8,00 dari 10,00 (80%)"
+  ],
+  "final_url": "https://v-class.gunadarma.ac.id/mod/quiz/review.php?attempt=157661&cmid=12179"
+}

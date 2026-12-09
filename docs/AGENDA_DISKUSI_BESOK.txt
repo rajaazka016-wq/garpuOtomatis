@@ -1,0 +1,80 @@
+================================================================================
+                    AGENDA & REKAP PROYEK V-CLASS AUTOMATION
+                          Persiapan Diskusi Besok
+================================================================================
+
+0. BARU SELESAI: AUTO-NOTIF WATCHDOG (CRON)
+--------------------------------------------------------------------------------
+Status  : SELESAI & TERUJI
+Fungsi  : Tiap 30 menit otomatis login + scan V-Class, dan kirim notif ke
+          Telegram HANYA kalau ada tugas/kuis BARU. Tanpa klik tombol.
+
+- File notifier : vclass-automation\notifier.py
+- File launcher : AppData\Local\hermes\scripts\vclass_watchdog.py
+- State dedup   : vclass-automation\state\seen_items.json
+- Cron job ID   : c5123dadd090 (schedule: 0 9,21 * * * )
+- Jadwal cron   : JAM 09:00 dan 21:00 WIB (2x sehari)
+
+Catatan penting:
+- Run pertama = SEEDING (diam, biar gak nge-flood tugas lama).
+- stdout sengaja KOSONG -> cron gak spam pesan ke terminal Hermes.
+- Notif dikirim notifier.py sendiri lewat Telegram Bot API.
+- Kalau crash, wrapper kirim alert Telegram (watchdog-on-watchdog).
+
+Dua bug yang sudah dibereskan:
+1. .sh TIDAK bisa dipakai -> Hermes cron di Windows coba lewat WSL bash (gak ada).
+   Solusi: pakai wrapper .py.
+2. PYTHONPATH dari venv Hermes bocor ke proses anak -> lxml/docx ketarik dari
+   venv Hermes yang rusak -> notifier mati sebelum sempat notif.
+   Solusi: buang semua variabel PYTHON* sebelum spawn subprocess.
+
+Cara ganti frekuensi: cronjob update job_id c5123dadd090, schedule misal
+"0 */2 * * *" (tiap 2 jam), atau "0 9,20 * * *" (jam 9 & 20 WIB).
+
+
+================================================================================
+1. STATUS TERAKHIR YANG SUDAH JALAN 100%
+================================================================================
+--------------------------------------------------------------------------------
+- SSO Microsoft 365 Login:
+  Otomatisasi login headless Microsoft Entra ID (Akun student + password + bypass KMSI)
+  berhasil stabil dan dapet sesi Moodle resmi (User: RAJA AZKA OKTABRIANO - 51425061).
+
+- Semester Baru Terdeteksi (PTA 2026/2027):
+  Mata Kuliah: PTA 2026/2027 | 2-FTI | Komputasi Big Data | TEAM TEACHING (ID: 8)
+
+- Bot Telegram Control Center (@vclassAnswerAutomaticlyBot):
+  Aktif di background, diproteksi khusus Chat ID lo (6664530777).
+  Tombol Scan, Setting Provider/Model (9router), dan Log Telemetry sudah jalan.
+
+- Engine Tugas Dokumen (mod/assign):
+  Pipeline download materi + prompt Gemini + compile ke DOCX/PDF sudah beres,
+  termasuk trial render efek tulisan tangan di kertas folio.
+
+
+2. PR / AGENDA DISKUSI BESOK (FITUR AUTO-SOLVER KUIS)
+--------------------------------------------------------------------------------
+Kasus:
+Tugas aktif saat ini bukan upload file, melainkan Kuis Pilihan Ganda Online (mod/quiz):
+- Judul       : Kuis M01: An Overview of Big Data Computing (ID: 58)
+- Bentuk Soal : 20 Soal Pilihan Ganda (A, B, C, D)
+- Waktu       : Dibatasi 60 Menit (timer langsung jalan saat start)
+- Kesempatan  : 3x attempt (nilai tertinggi yang diambil)
+
+Yang Perlu Kita Bikin Besok (quiz_solver.py):
+1. State Machine Start Attempt:
+   - Handle form start attempt (cmid, sesskey, preflight check).
+2. Question & Choice Parser:
+   - Ekstrak teks soal dan nama input radio button opsi jawaban per halaman.
+3. AI Answer Selector:
+   - Baca materi M01 (slide Big Data) -> prompt Gemini 9router buat milih A/B/C/D.
+4. Submission Engine:
+   - Centang opsi jawaban -> submit attempt -> finish & review.
+
+Opsi Desain Alur Besok:
+- Opsi A (Semi-Auto): Bot ekstrak soal -> kasih rekomendasi jawaban A/B/C/D ke Telegram lo -> lo yang klik/review.
+- Opsi B (Full-Auto): Bot langsung klik attempt, jawab semua nomor, dan submit otomatis ke V-Class.
+
+================================================================================
+File Disimpan di: C:\Users\Hp\Documents\hermesDir\vclass-automation\AGENDA_DISKUSI_BESOK.txt
+================================================================================
