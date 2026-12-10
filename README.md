@@ -135,3 +135,8 @@ repositories.
 If you find a credential, token, or other secret committed to this public
 repository, please report it privately instead of opening a public issue.
 See [`SECURITY.md`](SECURITY.md).
+
+## Contributors
+
+- [tlemuxk89](https://github.com/tlemuxk89) - maintainer of this fork:
+  Muse mode, Rust checker and bot, docs and releases.
