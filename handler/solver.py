@@ -7,8 +7,9 @@ from typing import Optional, List, Dict
 import docx
 from docx.shared import Inches, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-import win32com.client
-import pythoncom
+# win32com / pythoncom sengaja TIDAK di-import di top-level: keduanya
+# Windows-only dan membuat modul ini gagal di-import di Linux.
+# Di-import lazy di dalam convert_docx_to_pdf() saja.
 from pypdf import PdfReader
 from openai import OpenAI
 from google import genai
@@ -67,13 +68,28 @@ def solve_with_llm(
     api_key: Optional[str] = None,
     model: Optional[str] = None
 ) -> str:
-    """Solve assignment using configured LLM (9router/OpenAI-compatible or native Gemini)."""
+    """Solve assignment using configured LLM (Muse tanpa API key, 9router/OpenAI-compatible, atau native Gemini)."""
+    model_name = model or config.LLM_MODEL
+    provider = config.LLM_PROVIDER
+
+    # Mode Muse: tanpa API key, tanpa LLM eksternal. Prompt masuk antrean
+    # muse_queue/ dan jawaban dibaca dari muse_answers/ oleh Muse.
+    # Kalau jawaban belum ada, MuseAnswerPending dilempar (jangan mengarang).
+    if provider == "muse":
+        from handler.muse_llm import MuseLLMClient
+
+        logger.info("Solving via Muse (mode tanpa LLM eksternal, antrean file)...")
+        return MuseLLMClient().ask(
+            prompt=f"Judul Tugas: {assignment_title}\nPetunjuk Dosen: {instructions}\n\n"
+                   f"Materi:\n{material_context[:12000] if material_context else 'Tidak ada materi terlampir.'}\n\n"
+                   f"Soal:\n{question_text}",
+            context="Asisten akademik Teknik Informatika Universitas Gunadarma. "
+                    "Jawab rapi, akurat, sistematis, langkah demi langkah, bahasa Indonesia formal.",
+        )
+
     key = api_key or config.LLM_API_KEY
     if not key:
         raise ValueError("API Key is not set. Please set LLM_API_KEY in .env or environment.")
-
-    model_name = model or config.LLM_MODEL
-    provider = config.LLM_PROVIDER
 
     system_instruction = (
         "Anda adalah asisten akademik cerdas untuk mahasiswa Teknik Informatika Universitas Gunadarma. "
@@ -307,7 +323,15 @@ def generate_solution_docx(
     return output_path
 
 def convert_docx_to_pdf(docx_path: Path, pdf_path: Path) -> Path:
-    """Convert .docx file to .pdf using native Word COM automation."""
+    """Convert .docx file to .pdf using native Word COM automation (Windows only)."""
+    try:
+        import win32com.client
+        import pythoncom
+    except ImportError as e:
+        raise RuntimeError(
+            "Konversi Word ke PDF butuh Microsoft Word (win32com/pythoncom) "
+            "dan hanya tersedia di Windows. Di Linux/macOS fungsi ini tidak bisa jalan."
+        ) from e
     pythoncom.CoInitialize()
     try:
         word = win32com.client.Dispatch("Word.Application")
