@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="KhususAbri - V-Class automation for Universitas Gunadarma">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="0.55" stop-color="#14213d"/>
+      <stop offset="1" stop-color="#1b4332"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ca5e0"/>
+      <stop offset="0.5" stop-color="#f77f00"/>
+      <stop offset="1" stop-color="#38b000"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="1120" cy="60" r="120" fill="#ffffff" opacity="0.04"/>
+  <circle cx="120" cy="280" r="90" fill="#ffffff" opacity="0.04"/>
+  <circle cx="640" cy="160" r="180" fill="#ffffff" opacity="0.02"/>
+  <text x="640" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#ffffff" letter-spacing="2">KhususAbri</text>
+  <text x="640" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e0e1dd" letter-spacing="1">V-Class automation for Universitas Gunadarma</text>
+  <rect x="440" y="220" width="400" height="6" rx="3" fill="url(#bar)"/>
+  <text x="640" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#a7c4bc">Moodle &#183; Telegram bot &#183; Rust &#183; Muse mode</text>
+</svg>

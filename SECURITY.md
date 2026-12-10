@@ -1,5 +1,9 @@
 # Security Policy
 
+![Security](https://img.shields.io/badge/security-report--privately-red?logo=github)
+![Public repo](https://img.shields.io/badge/repo-public-orange)
+![Secrets](https://img.shields.io/badge/secrets-never--commit-red)
+
 ## This is a public repository
 
 Everything committed here is visible to anyone. Never commit:

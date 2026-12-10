@@ -1,5 +1,12 @@
 # Rust - V-Class checker dan bot Telegram
 
+![Rust](https://img.shields.io/badge/rust-2021-orange?logo=rust&logoColor=white)
+![Checker](https://img.shields.io/badge/vclass__check-ready-38b000)
+![Bot](https://img.shields.io/badge/vclass__bot-ready-38b000)
+![Telegram](https://img.shields.io/badge/telegram-bot-2CA5E0?logo=telegram&logoColor=white)
+
+![Tech stack](https://skillicons.dev/icons?i=rust,telegram,github,md)
+
 Dua program Rust, sumber saja (tanpa `target/`, tanpa `inbox/`/`outbox/`).
 
 ## vclass_check

@@ -1,8 +1,15 @@
 # Contributing to garpuOtomatis
 
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?logo=github)
+![Python](https://img.shields.io/badge/python-3.12%2B-blue?logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-2021-orange?logo=rust&logoColor=white)
+![Checks](https://img.shields.io/badge/checks-py__compile%20%7C%20cargo%20check-38b000)
+
 Thank you for contributing. This project automates V-Class (Moodle) checks
 for Universitas Gunadarma students, with a Telegram bot as the remote
 interface. Keep contributions focused, tested, and free of credentials.
+
+![Tech stack](https://skillicons.dev/icons?i=py,rust,github,md)
 
 ## How to contribute
 
