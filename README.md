@@ -1,29 +1,47 @@
+<div align="center">
+
 # KhususAbri
 
-musa kunyuk
+**V-Class automation for Universitas Gunadarma**
 
-V-Class automation for Universitas Gunadarma (Moodle LMS): a headless Moodle
-client with Microsoft 365 SSO login, an activity scanner (quiz / assignment /
-forum), quiz and forum engines, and a Telegram bot as the remote interface.
+> musa kunyuk
+
+[![Python](https://img.shields.io/badge/python-3.12%2B-blue)](requirements.txt)
+[![Rust](https://img.shields.io/badge/rust-2021-orange)](rust/)
+[![Telegram](https://img.shields.io/badge/telegram-bot-2CA5E0)](bot_telegram.py)
+[![Release](https://img.shields.io/github/v/release/tlemuxk89/garpuOtomatis)](https://github.com/tlemuxk89/garpuOtomatis/releases/tag/v0.1.0)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+
+*Headless Moodle client · Activity scanner · Quiz & forum engines · Telegram bot · Rust checker & bot · Muse mode without an LLM API key*
+
+</div>
+
+---
+
+## What is this?
+
+**garpuOtomatis** automates [V-Class](https://v-class.gunadarma.ac.id) (Moodle LMS)
+checks for Universitas Gunadarma students: it logs in with Microsoft 365 SSO,
+scans courses for assignments, quizzes, and forums, drafts quiz answers and
+forum replies from course material, and reports everything through a Telegram
+bot — so you check your tasks from your phone instead of opening the LMS.
+
 This fork is maintained at `tlemuxk89/garpuOtomatis`, forked from
-`rajaazka016-wq/garpuOtomatis`. The working rules and architecture are
-documented in [`AGENTS.md`](AGENTS.md).
+`rajaazka016-wq/garpuOtomatis`. Working rules and architecture live in
+[`AGENTS.md`](AGENTS.md).
 
-## Features
+| Capability | Where | Notes |
+| --- | --- | --- |
+| Headless V-Class check | `moodle.py`, `agy_cli.py` | Check-only by default |
+| Telegram bot | `bot_telegram.py`, `rust/vclass_bot/` | Menu, `/cek_tugas`, reports |
+| Quiz engine | `handler/quiz_solver.py` | Drafts, 3-pass voting |
+| Forum engine | `handler/forum_core.py` | Draft replies, never auto-posts |
+| Scheduled checks | `cron_full_blind.py` | Daily consolidated report |
+| Rust checker | `rust/vclass_check/` | Full Rust, check-only |
+| Muse mode | `handler/muse_llm.py` | No LLM API key needed |
 
-- **Headless V-Class check** — read courses, assignments, quizzes, and forum
-  activity without opening a browser. Check-only by default: nothing is
-  submitted, answered, or posted unless explicitly requested.
-- **Telegram bot interface** — check tasks, see completed work, and read the
-  daily report from Telegram. See `bot_telegram.py` and `rust/vclass_bot/`.
-- **Quiz and forum engines** — draft quiz answers and forum replies from
-  course material. Drafts stay drafts until a human reviews them.
-- **Scheduled checks** — periodic task checks with a consolidated daily report
-  (`laporan_consolidator.py`, `cron_full_blind.py`).
-- **Muse mode (default in this fork)** — answers come directly from Muse
-  through a file queue, with no LLM API key and no external LLM call.
-- **Rust checker and bot** — the auto-check and the Telegram bot are also
-  available as full Rust programs under `rust/`.
+> **Check-only by default.** Nothing is submitted, answered, or posted unless
+> you explicitly ask for it. Drafts stay drafts until a human reviews them.
 
 ## Quick start
 
@@ -32,20 +50,22 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate
 # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # then fill in your own credentials, never commit .env
+cp .env.example .env   # fill in your own credentials — never commit .env
 ```
 
-Configure with `.env` (see [`.env.example`](.env.example) for every variable).
-The only required values are your V-Class credentials and, if you use it, your
-Telegram bot token. Keep `.env` out of version control — it is already in
-`.gitignore`.
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `VCLASS_USERNAME` / `VCLASS_PASSWORD` | Yes | V-Class (Microsoft SSO) login |
+| `TELEGRAM_BOT_TOKEN` | For the bot | Your own Telegram bot token |
+| `LLM_PROVIDER` | No (default `muse`) | `muse`, `openai_compatible`, or `gemini` |
+| `LLM_API_KEY` | Only for openai/gemini | Not needed in Muse mode |
 
 ```bash
 python agy_cli.py --help
 python bot_telegram.py
 ```
 
-## Muse mode (no LLM API key)
+## Muse mode — no LLM API key
 
 Set in `.env`:
 
@@ -69,11 +89,12 @@ Previous providers still work unchanged: `LLM_PROVIDER=openai_compatible`
 (OpenRouter and similar, needs `LLM_API_KEY`) or `LLM_PROVIDER=gemini`
 (needs an API key). Muse mode needs no `LLM_API_KEY`.
 
-Safety rule in Muse mode: if an answer is still pending for a quiz question,
-the question is left unanswered. It is never guessed from the first option.
-See `handler/quiz_solver.py` (`get_best_choice` raises `MuseAnswerPending`).
+**Safety rule in Muse mode:** if an answer is still pending for a quiz
+question, the question is left unanswered. It is never guessed from the
+first option. See `handler/quiz_solver.py` (`get_best_choice` raises
+`MuseAnswerPending`).
 
-## Rust: checker and bot
+## Rust — checker & bot
 
 Rust sources live in `rust/` (no `target/` directory is committed):
 
@@ -91,7 +112,8 @@ cd rust/vclass_bot && cargo build --release
 Paths in the Rust code are configured through environment variables
 (`VCLASS_REPORT_PATH`, `VCLASS_BOT_INBOX`, `VCLASS_BOT_OUTBOX`,
 `VCLASS_REPORT_DIR`) with relative-path defaults. No absolute machine paths
-are hardcoded.
+are hardcoded. Prebuilt Linux binaries are attached to the
+[latest release](https://github.com/tlemuxk89/garpuOtomatis/releases/tag/v0.1.0).
 
 ## Ethics boundary
 
