@@ -9,3 +9,10 @@ temp/
 state/
 *.log
 run_log.txt
+# Mode Muse (versi fork ini): antrean prompt dan jawaban, jangan di-commit
+muse_queue/
+muse_answers/
+# Build Rust dan antrean bot Telegram (token/file tugas tidak boleh masuk repo)
+target/
+inbox/
+outbox/
