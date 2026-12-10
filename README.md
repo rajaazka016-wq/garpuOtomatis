@@ -24,7 +24,7 @@
 checks for Universitas Gunadarma students: it logs in with Microsoft 365 SSO,
 scans courses for assignments, quizzes, and forums, drafts quiz answers and
 forum replies from course material, and reports everything through a Telegram
-bot — so you check your tasks from your phone instead of opening the LMS.
+bot - so you check your tasks from your phone instead of opening the LMS.
 
 This fork is maintained at `tlemuxk89/garpuOtomatis`, forked from
 `rajaazka016-wq/garpuOtomatis`. Working rules and architecture live in
@@ -50,7 +50,7 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate
 # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # fill in your own credentials — never commit .env
+cp .env.example .env   # fill in your own credentials - never commit .env
 ```
 
 | Variable | Required | Purpose |
@@ -65,7 +65,7 @@ python agy_cli.py --help
 python bot_telegram.py
 ```
 
-## Muse mode — no LLM API key
+## Muse mode - no LLM API key
 
 Set in `.env`:
 
@@ -80,7 +80,7 @@ How it works:
 2. The operator (Muse) reads the queue and writes the answer to
    `muse_answers/<id>.json`.
 3. The code reads the answer. If no answer arrives within a short timeout,
-   `MuseAnswerPending` is raised with the `queue_id` — an answer is never
+   `MuseAnswerPending` is raised with the `queue_id` - an answer is never
    invented.
 4. Helpers `read_answer(queue_id)` and `list_pending()` live in
    `handler/muse_llm.py`.
@@ -94,14 +94,14 @@ question, the question is left unanswered. It is never guessed from the
 first option. See `handler/quiz_solver.py` (`get_best_choice` raises
 `MuseAnswerPending`).
 
-## Rust — checker & bot
+## Rust - checker & bot
 
 Rust sources live in `rust/` (no `target/` directory is committed):
 
-- `rust/vclass_check/` — V-Class auto-check in full Rust, check-only mode.
+- `rust/vclass_check/` - V-Class auto-check in full Rust, check-only mode.
   Credentials come only from the environment (`VCLASS_USERNAME`,
   `VCLASS_PASSWORD`).
-- `rust/vclass_bot/` — Telegram bot in full Rust. The bot token is read from
+- `rust/vclass_bot/` - Telegram bot in full Rust. The bot token is read from
   stdin once at startup and is never written to a file.
 
 ```bash
@@ -126,7 +126,7 @@ notifications, and practice-question generation from slides. See
 ## Contributing
 
 Contributions are welcome. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md)
-before opening a pull request — it covers the branch workflow, the checks to
+before opening a pull request - it covers the branch workflow, the checks to
 run (`py_compile`, `cargo check`), and the security rules for public
 repositories.
 

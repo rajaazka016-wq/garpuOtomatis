@@ -1,4 +1,4 @@
-# Rust — V-Class checker dan bot Telegram
+# Rust - V-Class checker dan bot Telegram
 
 Dua program Rust, sumber saja (tanpa `target/`, tanpa `inbox/`/`outbox/`).
 

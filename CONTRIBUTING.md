@@ -33,7 +33,7 @@ cd ../vclass_bot && cargo check
 
 Do not commit `target/`, `__pycache__/`, `muse_queue/`, `muse_answers/`,
 `outputs/`, `temp/`, `state/`, `inbox/`, `outbox/`, `*.log`, or `.env`.
-They are already covered by `.gitignore` — if one shows up in
+They are already covered by `.gitignore` - if one shows up in
 `git status`, stop and fix the ignore rules before committing.
 
 ## Rules for Muse mode
