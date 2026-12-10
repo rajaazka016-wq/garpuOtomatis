@@ -88,12 +88,23 @@ class ForumHandler:
         self.base_url = client.base_url
         self.section_resources = section_resources or []
 
-        # AI Clients
-        self.primary_client = OpenAI(base_url=config.LLM_BASE_URL, api_key=config.LLM_API_KEY)
-        self.primary_model = config.LLM_MODEL
+        # AI Clients. Mode Muse: tanpa API key, tanpa OpenAI client, supaya
+        # init tidak crash saat LLM_API_KEY kosong. Jalur openai/gemini di
+        # bawah tidak berubah.
+        self.is_muse = getattr(config, "LLM_PROVIDER", "") == "muse"
+        self.muse_client = None
+        if self.is_muse:
+            from handler.muse_llm import MuseLLMClient
+
+            self.muse_client = MuseLLMClient()
+            self.primary_client = None
+            self.primary_model = "muse"
+        else:
+            self.primary_client = OpenAI(base_url=config.LLM_BASE_URL, api_key=config.LLM_API_KEY)
+            self.primary_model = config.LLM_MODEL
         self.has_fallback = bool(
             config.FALLBACK_LLM_API_KEY and config.FALLBACK_LLM_BASE_URL and config.FALLBACK_LLM_MODEL
-        )
+        ) and not self.is_muse
         if self.has_fallback:
             self.fallback_client = OpenAI(
                 base_url=config.FALLBACK_LLM_BASE_URL, api_key=config.FALLBACK_LLM_API_KEY
@@ -105,6 +116,13 @@ class ForumHandler:
 
     def _call_llm(self, prompt: str) -> str:
         """Panggil LLM dengan auto-reconnect (timeout 45s, maks 3 attempt) sebelum failover ke provider cadangan."""
+        # Mode Muse: prompt masuk antrean, jawaban dibaca dari muse_answers/.
+        # Kalau jawaban belum ada, MuseAnswerPending dilempar (jangan mengarang
+        # tanggapan forum). Instruksi kosong sudah ditolak sebelum sampai ke
+        # sini oleh is_valid_instruction di process_forum / generate_response.
+        if self.is_muse:
+            return self.muse_client.ask(prompt)
+
         max_primary_attempts = 3
         last_prim_err = None
 
@@ -159,6 +177,11 @@ class ForumHandler:
 
     def generate_response(self, topic_title: str, topic_prompt: str, context_materials: str) -> str:
         """Hasilkan tanggapan forum berbobot 150-250 kata + marker wajib."""
+        # Instruksi kosong / hanya simbol ditolak SEBELUM memanggil LLM/Muse.
+        if not self.is_valid_instruction(topic_prompt):
+            raise ValueError(
+                "Instruksi dosen kosong atau tidak valid; tanggapan forum tidak dibuat."
+            )
         prompt = f"""Mata Kuliah / Topik Forum:
 {topic_title}
 

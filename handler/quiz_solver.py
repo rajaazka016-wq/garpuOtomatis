@@ -372,14 +372,26 @@ class LLMChoiceEngine:
     """Mesin pemilih jawaban dengan fitur Failover Provider dan Self-Consistency Multi-Pass."""
 
     def __init__(self, progress_callback: Optional[Callable[[str], None]] = None):
-        self.primary_client = OpenAI(base_url=config.LLM_BASE_URL, api_key=config.LLM_API_KEY)
-        self.primary_model = config.LLM_MODEL
+        # Mode Muse: tanpa API key, tanpa OpenAI client. Jawaban datang dari
+        # Muse lewat antrean file (handler/muse_llm.py). Jangan buat OpenAI
+        # client di sini supaya init tidak crash saat API key kosong.
+        self.is_muse = getattr(config, "LLM_PROVIDER", "") == "muse"
+        self.muse_client = None
+        if self.is_muse:
+            from handler.muse_llm import MuseLLMClient
+
+            self.muse_client = MuseLLMClient()
+            self.primary_client = None
+            self.primary_model = "muse"
+        else:
+            self.primary_client = OpenAI(base_url=config.LLM_BASE_URL, api_key=config.LLM_API_KEY)
+            self.primary_model = config.LLM_MODEL
         self.progress_callback = progress_callback
         self.current_q_num = ""
 
         self.has_fallback = bool(
             config.FALLBACK_LLM_API_KEY and config.FALLBACK_LLM_BASE_URL and config.FALLBACK_LLM_MODEL
-        )
+        ) and not self.is_muse
         if self.has_fallback:
             self.fallback_client = OpenAI(
                 base_url=config.FALLBACK_LLM_BASE_URL, api_key=config.FALLBACK_LLM_API_KEY
@@ -396,7 +408,12 @@ class LLMChoiceEngine:
         sama-sama tidak bisa dihubungi. Dipakai solve_entire_quiz untuk abort
         pra-attempt: lebih baik kuis tidak dikerjakan daripada attempt terbuang
         diisi jawaban kosong/placeholder (kasus quiz 16300, 7 Nov 2026).
+        Mode Muse: tidak ada panggilan live yang bisa dicek; antrean file
+        selalu siap ditulis, jadi kembalikan "muse" (jawaban menyusul dari
+        operator Muse, bukan dari LLM eksternal).
         """
+        if self.is_muse:
+            return "muse"
         try:
             self.primary_client.chat.completions.create(
                 model=self.primary_model,
@@ -424,6 +441,28 @@ class LLMChoiceEngine:
 
     def _call_llm_single(self, prompt: str, temperature: float = 0.1) -> Tuple[Optional[str], Optional[str], str]:
         """Panggil satu inferensi LLM dengan auto-reconnect (timeout 35s, maks 3 attempt) sebelum failover ke fallback."""
+        # Mode Muse: prompt masuk antrean, jawaban JSON dibaca dari muse_answers/.
+        # Kalau jawaban belum ada, kembalikan None agar pemanggil memakai jalur
+        # gagal yang sudah ada (jangan mengarang jawaban pilihan ganda).
+        if self.is_muse:
+            from handler.muse_llm import MuseAnswerPending
+
+            try:
+                raw = self.muse_client.ask(prompt)
+            except MuseAnswerPending as e:
+                logger.warning(f"[Muse] Jawaban belum tersedia (queue_id: {e.queue_id})")
+                self.last_muse_queue_id = e.queue_id
+                return None, None, f"Jawaban Muse belum tersedia (queue_id: {e.queue_id})"
+            try:
+                raw = re.sub(r"^```json\s*", "", raw.strip())
+                raw = re.sub(r"^```\s*", "", raw)
+                raw = re.sub(r"\s*```$", "", raw)
+                data = json.loads(raw)
+                return str(data.get("selected_value")), str(data.get("selected_letter")), str(data.get("reasoning"))
+            except Exception as e:
+                logger.warning(f"[Muse] Jawaban bukan JSON yang valid: {e}")
+                return None, None, f"Jawaban Muse bukan JSON yang valid: {e}"
+
         max_primary_attempts = 3
         last_prim_err = None
 
@@ -546,6 +585,11 @@ Berikan respon HANYA dalam format JSON valid berikut tanpa markdown backticks ta
             val, letter, reason = self._call_llm_single(prompt, temperature=0.1)
             if val is not None:
                 return val, letter or "A", reason, {"mode": "fast_single_pass", "confidence": "direct"}
+            if getattr(self, "is_muse", False):
+                # Mode Muse: jawaban belum ada = JANGAN tebak opsi pertama.
+                # Lempar pending supaya soal dibiarkan kosong, bukan dijawab asal.
+                from handler.muse_llm import MuseAnswerPending
+                raise MuseAnswerPending(getattr(self, "last_muse_queue_id", "unknown"))
             if options:
                 return str(options[0]["value"]), options[0].get("letter", "A"), "Fallback awal", {"mode": "fast_fallback"}
             return "", "", "Nihil opsi", {"mode": "error"}
@@ -561,6 +605,10 @@ Berikan respon HANYA dalam format JSON valid berikut tanpa markdown backticks ta
                 pass_results.append((val, letter or "A", reason))
 
         if not pass_results:
+            if getattr(self, "is_muse", False):
+                # Mode Muse: jawaban belum ada = JANGAN tebak opsi pertama.
+                from handler.muse_llm import MuseAnswerPending
+                raise MuseAnswerPending(getattr(self, "last_muse_queue_id", "unknown"))
             if options:
                 return str(options[0]["value"]), options[0].get("letter", "A"), "Fallback (semua pass gagal)", {"mode": "fallback_error"}
             return "", "", "Nihil opsi", {"mode": "error"}
@@ -666,6 +714,20 @@ Respon HANYA dalam format JSON valid berikut (tanpa markdown backticks):
                     result[name] = str(val)
             return result
 
+        # Mode Muse: jawaban JSON dari antrean; kalau belum ada, kembalikan
+        # {} (jangan mengarang pasangan matching).
+        if self.is_muse:
+            from handler.muse_llm import MuseAnswerPending
+
+            try:
+                return _parse_and_return(self.muse_client.ask(prompt))
+            except MuseAnswerPending as e:
+                logger.warning(f"[Match Solver] Jawaban Muse belum tersedia (queue_id: {e.queue_id})")
+                return {}
+            except Exception as e:
+                logger.warning(f"[Match Solver] Gagal baca jawaban Muse: {e}")
+                return {}
+
         # Primary LLM
         for attempt in range(1, 4):
             try:
@@ -727,6 +789,17 @@ Berikan HANYA teks jawaban esai langsung tanpa basa-basi pembuka atau penutup.""
         if self.progress_callback:
             self.progress_callback(f"Sedang menyusun jawaban esai #{q_num}...", "dalam proses")
 
+        # Mode Muse: jawaban esai dari antrean; kalau belum ada, kosongkan
+        # (jangan kirim placeholder ke dosen).
+        if self.is_muse:
+            from handler.muse_llm import MuseAnswerPending
+
+            try:
+                return self.muse_client.ask(prompt).strip()
+            except MuseAnswerPending as e:
+                logger.warning(f"[Essay Solver] Jawaban Muse belum tersedia (queue_id: {e.queue_id})")
+                return ""
+
         # Coba Primary LLM Client
         for attempt in range(1, 4):
             try:
@@ -782,6 +855,16 @@ Pertanyaan Isian Singkat:
 Tugas:
 Jawab dengan istilah, kata kunci, atau angka yang PERSIS dan SINGKAT (1-3 kata atau angka saja).
 Berikan HANYA nilai isian tersebut tanpa penjelasan tambahan."""
+
+        # Mode Muse: jawaban singkat dari antrean; kalau belum ada, kosongkan.
+        if self.is_muse:
+            from handler.muse_llm import MuseAnswerPending
+
+            try:
+                return self.muse_client.ask(prompt).strip()
+            except MuseAnswerPending as e:
+                logger.warning(f"[ShortAnswer] Jawaban Muse belum tersedia (queue_id: {e.queue_id})")
+                return ""
 
         for attempt in range(1, 4):
             try:
